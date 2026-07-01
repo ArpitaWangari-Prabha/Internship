@@ -1,3 +1,4 @@
+#Q1
 num1 = int(input("Enter first number:"))
 num2 = int(input("Enter second number"))
 try:
@@ -7,11 +8,13 @@ except ZeroDivisionError as e:
 else:
     print("Result:",result)
 
+#Q2
 try:
     num = int(input("Enter a number:"))
 except ValueError as e:
     print("Invalid input.Please enter a number")
 
+#Q3
 number =  [1,2,3,4,5]
 index = int(input("Enter index:"))
 try:
@@ -19,6 +22,7 @@ try:
 except IndexError as e:
     print("Index out of range")
 
+#Q4
 num1 = int(input("Enter first number:"))
 num2 = int(input("Enter second number"))
 try:
@@ -28,6 +32,15 @@ except ZeroDivisionError as e:
 else:
     print("Result:",result)
 
+#Q5
+try:
+    file = open("student.txt","w")
+except FileNotFoundError as e:
+    print("File does not found")
+finally:
+    print("File operation completed")
+
+#Q6
 list = [1,2,4,6,5,7]
 i = int(input("Enter a index:"))
 try:
@@ -38,8 +51,17 @@ except ValueError as e:
 except IndexError as e:
     print("Index out of range")
 
-class NegativeNumberErrror(Exception):
+#Q7
+class NegativeNumberError(Exception):
+    """Custom exception for negative numbers."""
     pass
-num = int(input("Enter a number:"))
-if num > 0:
-    raise NegativeNumberErrror("Negative numbers are not allowed")
+try:
+    user_input = float(input("Enter a number: "))
+    if user_input < 0:
+        raise NegativeNumberError("Negative numbers are not allowed.")
+    print(f"You entered a valid number: {user_input}")
+except NegativeNumberError as e:
+    print(e)
+except ValueError:
+    print("Invalid input. Please enter a valid number.")
+

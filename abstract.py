@@ -1,3 +1,4 @@
+#Q1
 from abc import ABC,abstractmethod
 class Vehicle:
     @abstractmethod
@@ -6,10 +7,10 @@ class Vehicle:
 class Car(Vehicle):
     def start(self):
         print("Car is Starting")
-
 obj = Car()
 obj.start()
 
+#Q2
 class Animal:
     @abstractmethod
     def sound(self):
@@ -25,6 +26,7 @@ C = Cat()
 D.sound()
 C.sound()
 
+#Q3
 class Shape:
     def draw(self):
         pass
@@ -39,7 +41,7 @@ R = Rectangle()
 C.draw()
 R.draw()
 
-
+#Q4
 class Bird:
     def fly(self):
         pass
@@ -55,7 +57,7 @@ obj = [S,E]
 for i in obj:
     i.fly()
 
-
+#Q5
 class Employee:
     def work(self):
         pass
